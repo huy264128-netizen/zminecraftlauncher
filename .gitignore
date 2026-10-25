@@ -1,0 +1,21 @@
+# CMake build output
+/build/
+/build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Qt and Qt Creator generated/user files
+.qt/
+.qtc_clangd/
+.qtcreator/*.user
+
+# Legacy Qt Creator project metadata (CMakeLists.txt is the source of truth)
+/zminecraftlauncher.cflags
+/zminecraftlauncher.config
+/zminecraftlauncher.creator
+/zminecraftlauncher.cxxflags
+/zminecraftlauncher.files
+/zminecraftlauncher.includes
