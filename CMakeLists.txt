@@ -40,6 +40,8 @@ list(APPEND ZML_SOURCES ${PLATFORM_SOURCES})
 # Keep configuration usable while the source tree is still being created.
 if(ZML_SOURCES)
   qt_add_executable(zml ${ZML_SOURCES})
+  # Keep automoc up to date when headers are added through the glob.
+  set_property(TARGET zml APPEND PROPERTY AUTOGEN_TARGET_DEPENDS ${HEADER_FILES})
   target_include_directories(zml PRIVATE
         "${CMAKE_CURRENT_SOURCE_DIR}/include")
   target_link_libraries(zml PRIVATE
