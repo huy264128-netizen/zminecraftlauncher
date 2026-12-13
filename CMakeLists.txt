@@ -10,7 +10,7 @@ set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTORCC ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Core Gui Network Widgets)
+find_package(Qt6 6.9 REQUIRED COMPONENTS Core Gui Network NetworkAuth Widgets)
 find_package(Qt6Keychain CONFIG REQUIRED)
 
 # Shared sources: src/<module>/*.cpp
@@ -48,6 +48,7 @@ if(ZML_SOURCES)
         Qt6::Core
         Qt6::Gui
         Qt6::Network
+        Qt6::NetworkAuth
         Qt6::Widgets
         Qt6Keychain::Qt6Keychain)
 endif()
